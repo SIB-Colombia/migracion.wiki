@@ -1,12 +1,12 @@
 La información a migrar corresponde a la de las fichas que se encuentran actualmente en el editor de fichas en su [versión intermedia](http://www.biodiversidad.co:3000/index.php/site/login). Para acceder a los mismos, ingrese a la plataforma con la clave y usuario que le han sido asignados. A continuación encontrará el documento con las fichas que le han sido asignadas:
 
-Alexander Trujillo 
+*Alexander Trujillo*
 
-Edgar Herrera
+*Edgar Herrera*
 
-[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)
+*[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)*
 
-Natalia Gómez 
+*Natalia Gómez*
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
 
