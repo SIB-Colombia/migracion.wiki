@@ -7,4 +7,4 @@ En la primera página encontrará un índice en el panel izquierdo, donde se enc
 > _A) Índice de secciones B) Panel donde se documentan los elementos de cada sección, en este caso en el índice está seleccionada la sección “Nomenclatura y Clasificación” y aparecen en el panel los elementos de ésta. C) Botón para avanzar a la siguiente sección._
 
 #Controles de la herramienta
-<img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/editor.png' />
+<img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/controles.png' />
