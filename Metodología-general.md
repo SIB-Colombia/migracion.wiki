@@ -4,4 +4,4 @@ Ingrese al editor de fichas a través de la URL que le fue entregada. Allí enco
 En la primera página encontrará un índice en el panel izquierdo, donde se encuentran todas las secciones de acuerdo al estándar Plinian Core (A); en el panel derecho aparece el desglose de los elementos de cada sección disponible para su documentación (B), ésta puede estar atomizada mediante el uso de vocabularios controlados o no estructurada para documentar información en un campo de texto abierto. Recuerde que toda la información documentada en estos campos de texto abierto debe estar con sus respectivas citas y/o referenciadas asociadas (Ver sección elementos comunes a todas las páginas).
 
 
-<img src='https://github.com/SIB-Colombia/migracion/wiki/imagenes/ipt2/v22/editor.png' />
+<img src='https://github.com/SIB-Colombia/migracion/wiki/imagenes/editor.png' />
