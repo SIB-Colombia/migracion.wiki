@@ -4,5 +4,5 @@ Para realizar una consulta siga los siguientes pasos:
 
 1. Haga clic en **"New Issue"**
 2. Asigne un titulo que describa apropiadamente la duda o consulta.
-3. Mencione al equipo de migración haciendo uso del tag @equipo_m.
+3. Mencione al equipo de migración haciendo uso del tag **_@equipo_m_**.
 4. Realice la consulta.
