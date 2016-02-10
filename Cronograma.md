@@ -1,6 +1,6 @@
 Se espera que este cronograma sea actualizado y llevado a cabo por cada uno de los responsables. A continuación encontrará el documento con el formato del cronograma (hoja cronograma):
 
-*Alexander Trujillo*
+*[Alexander Trujillo](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)*
 
 *[Edgar Herrera](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)*
 
