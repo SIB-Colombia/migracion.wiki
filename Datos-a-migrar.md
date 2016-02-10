@@ -6,13 +6,13 @@ Edgar Herrera
 
 [Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)
 
-Natalia Gomez 
+Natalia Gómez 
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
 
-## Descripción del archivo
+### Descripción del archivo
 
-### nombre
+**nombre**
 Es el nombre del taxón o el nombre de la ficha.
 
 ### id
@@ -38,5 +38,3 @@ Familia del taxón
 
 ### proveedor_de_contenido
 Indica el proveedor de contenido a ser documentado en el Editor de Fichas.
-
-En el documento Cifras CBC encontrará las fichas que le fueron asignadas. Filtre el documento según su identificación y haga clic en las url_admin para iniciar con la primera ficha y empezar la migración .
