@@ -6,7 +6,7 @@ La información a migrar corresponde a la de las fichas que se encuentran actual
 
 *[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)*
 
-*Natalia Gómez*
+*[Natalia Gómez](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit?usp=sharing)*
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
 
