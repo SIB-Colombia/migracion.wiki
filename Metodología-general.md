@@ -8,3 +8,5 @@ En la primera página encontrará un índice en el panel izquierdo, donde se enc
 
 ##Controles de la herramienta
 <img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/controles.png' />
+
+Vaya al documento completo de la metodología [aquí](https://docs.google.com/a/humboldt.org.co/document/d/1a5lHAP6T6YEbfT2TBCwB2ClteF7jcD8hmNNmSyGFIhw/edit?usp=sharing)
