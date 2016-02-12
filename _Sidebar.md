@@ -2,6 +2,7 @@
 + [[Datos a migrar|Datos a migrar]]
 + [[Cronograma|Cronograma]]
 + [[Perfíl|Perfíl]]
++ [[Fichas Nuevas|Fichas Nuevas]]
 + [[Metodología general|Metodología general]]
    - [[Referencias|Referencias]]
 + [[Dudas y Consultas|Dudas y Consultas]]
