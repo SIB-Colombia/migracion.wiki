@@ -9,3 +9,6 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 *[Natalia Gómez](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit?usp=sharing)*
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
+
+## Objetivo de este producto
+
