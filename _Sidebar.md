@@ -1,5 +1,6 @@
 + [[Inicio|Home]]
 + [[Datos a migrar|Datos a migrar]]
++ [[Fichas nuevas|Fichas nuevas]]
 + [[Cronograma|Cronograma]]
 + [[Perfíl|Perfíl]]
 + [[Fichas Nuevas|Fichas Nuevas]]
