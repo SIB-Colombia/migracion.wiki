@@ -2,10 +2,11 @@ Las Fichas Nuevas que cada uno debe agregar al catálogo se seleccionaron tenien
 
 A continuación encontrará la información y el enlace al documento con las Fichas Nuevas que le han sido asignadas (hoja Fichas Nuevas).
 
-*[Alexander Trujillo](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)*
-9 Especies de reptiles, entre ellas dos subespecies de Cocodrilo. Por favor determinar si se realiza ficha para cada una de las subespecies y además buscar otras especies de reptiles (traficadas o representativas para el país; que no estén en el catálogo obviamente) para completar las 10 fichas nuevas requeridas para el contrato.
+*[Alexander Trujillo - Reptiles](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)*
 
-*[Edgar Herrera](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)*
+7 especies y 2 subespecies.
+
+*[Edgar Herrera - Anfibios](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)*
 
 
 *[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)*
