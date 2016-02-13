@@ -7,7 +7,7 @@ A continuación encontrará la información y el enlace al documento con las Fic
 *[Edgar Herrera - Anfibios:](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)* diez fichas de anfibios.
 
 
-*[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)*
+*[Julián León:](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)* diez dichas de mamíferos.
 
 *[Natalia Gómez](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit?usp=sharing)*
 
