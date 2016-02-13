@@ -10,5 +10,3 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
 
-## Objetivo de este producto
-
