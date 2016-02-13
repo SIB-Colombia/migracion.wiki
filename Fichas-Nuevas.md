@@ -2,9 +2,9 @@ Las Fichas Nuevas que cada uno debe agregar al catálogo se seleccionaron tenien
 
 A continuación encontrará la información y el enlace al documento con las Fichas Nuevas que le han sido asignadas (hoja Fichas Nuevas).
 
-*[Alexander Trujillo - Reptiles:](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)* 7 especies y 2 subespecies.
+*[Alexander Trujillo - Reptiles:](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)* siete especies y dos subespecies (una pendiente).
  
-*[Edgar Herrera - Anfibios](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)*
+*[Edgar Herrera - Anfibios:](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)*
 
 
 *[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)*
