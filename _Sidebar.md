@@ -4,6 +4,6 @@
 + [[Cronograma|Cronograma]]
 + [[Perfil PliC|Perfil PliC]]
 + [[Metodología Editor|Metodología Editor]]
-+ [[Referencias|Referencias]]
++ [[Metodología Referencias|Metodología Referencias]]
 + [[Dudas y Consultas|Dudas y Consultas]]
 + [[Enlaces de interés|Enlaces de interés]]
