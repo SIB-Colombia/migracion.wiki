@@ -2,7 +2,7 @@
 + [[Datos a migrar|Datos a migrar]]
 + [[Fichas nuevas|Fichas nuevas]]
 + [[Cronograma|Cronograma]]
-+ [[Perfíl PliC|Perfíl PliC]]
++ [[Perfil PliC|Perfil PliC]]
 + [[Metodología general|Metodología general]]
    - [[Referencias|Referencias]]
 + [[Dudas y Consultas|Dudas y Consultas]]
