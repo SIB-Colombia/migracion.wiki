@@ -1,4 +1,4 @@
-+ [[*Noticias*|Notocias]]
++ [[*Noticias*|Noticias]]
 + [[Inicio|Home]]
    + [[Producto 1|Producto 1]]
    + [[Producto 2|Producto 2]]
