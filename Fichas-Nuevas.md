@@ -9,6 +9,6 @@ A continuación encontrará la información y el enlace al documento con las Fic
 
 *[Julián León - Mamíferos:](https://docs.google.com/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit#gid=2028233657)* diez especies.
 
-*[Natalia Gómez - Insectos:](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=1284899575)* dos especies y una subespecie (siete pendientes).
+*[Natalia Gómez - Insectos:](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=1284899575)* dos especies (ocho pendientes).
 
 Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
