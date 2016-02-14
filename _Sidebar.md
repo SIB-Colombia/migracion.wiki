@@ -1,3 +1,5 @@
++ [[*Noticias*|Notocias]]
+
 + [[Inicio|Home]]
    + [[Producto 1|Producto 1]]
    + [[Producto 2|Producto 2]]
@@ -8,4 +10,3 @@
 + [[Metodología Referencias|Metodología Referencias]]
 + [[Documentar un issue|Documentar un issue]]
 + [[Enlaces de interés|Enlaces de interés]]
-+ [[*Noticias*|Notocias]]
