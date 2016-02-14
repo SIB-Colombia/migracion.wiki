@@ -4,7 +4,7 @@ Este repositorio ha sido creado como una guía de referencia rápida para la mig
 
 ## Vista general del proceso
 
-# 1. Cronograma y plan de trabajo
+### 1. Cronograma y plan de trabajo
 
 Documente en la _columna B_ de la hoja **Producto 1** la cantidad de fichas que realizará por día y el tipo de fichas que trabajó. Observe el siguiente ejemplo:
 
