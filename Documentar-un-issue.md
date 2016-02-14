@@ -2,7 +2,7 @@ Las dudas y consultas se responderán unicamente a través de los [_Issues_ del 
 
 Para realizar una consulta siga los siguientes pasos:
 
-1. Haga clic en **"New Issue"**
+1. Haga clic en **"New issue"**
 
 <img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/new.png' />
 
