@@ -1,0 +1,1 @@
+Documento con la propuesta para la documentación de información de reptiles en el Catálogo de la Biodiversidad de Colombia según el perfil del estándar Plinian Core incluyendo la definición y vocabularios controlados de cada uno de los elementos.
