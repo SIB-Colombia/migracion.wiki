@@ -30,5 +30,3 @@ _Primera entrega_
 _Segunda entrega_
 * Finalización del producto 5 el 15 de marzo, realizando 10 fichas diarias durante 28 días, 5 diarias durante 4 días y 8 el último día.
 * Finalización del producto 6 el 15 de marzo.
-
-Documente en la _columna B_ de la hoja **Producto 1** la cantidad de fichas que realizará por día y el tipo de fichas que trabajó. Observe el siguiente ejemplo:
