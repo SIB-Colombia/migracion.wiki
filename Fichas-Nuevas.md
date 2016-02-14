@@ -1,6 +1,6 @@
-Las Fichas Nuevas que cada uno debe agregar al catálogo se seleccionaron teniendo presente un documento interno trabajado de la mano entre el Instituto Humboldt y el Instituto de Ciencias Naturales de la Universidad Nacional en el que se listan varias de las principales especies traficadas del país.
+Las Fichas Nuevas que cada uno debe agregar al catálogo se seleccionaron teniendo presente un documento interno  en el que se listan varias de las principales especies traficadas del país.
 
-A continuación encontrará la información y el enlace al documento con las Fichas Nuevas que le han sido asignadas (hoja Fichas Nuevas).
+A continuación encontrará la información y el enlace al documento con las Fichas Nuevas que le han sido asignadas:
 
 *[Alexander Trujillo - Reptiles:](https://docs.google.com/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit#gid=47410059)* siete especies y dos subespecies (una pendiente).
  
