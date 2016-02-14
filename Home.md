@@ -15,7 +15,7 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
 **EJEMPLO**
 
-En el siguiente archivo se puede ver que el contratista realizó la firma de su contrato el _11 de febrero_, por lo tanto su cronograma establece las siguientes entregas:
+En el siguiente archivo se puede ver que el contratista realizó la firma de su contrato el _11 de febrero_, su plan de trabajo muestra que actualizó fichas de reptiles, creó fichas de reptiles y por ultimo actualizó fichas de plantas. Por lo tanto el documento muestra:
 
 _Primera entrega_
 * Finalización del producto 1 el 16 de febrero.
