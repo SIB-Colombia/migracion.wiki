@@ -6,5 +6,4 @@
 + [[Metodología Editor|Metodología Editor]]
 + [[Referencias|Referencias]]
 + [[Dudas y Consultas|Dudas y Consultas]]
-+ [[Resumen de productos|Resumen de productos]]
 + [[Enlaces de interés|Enlaces de interés]]
