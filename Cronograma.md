@@ -1,4 +1,4 @@
-Se espera que este cronograma sea actualizado y llevado a cabo por cada uno de los responsables. A continuación encontrará el documento con el formato del cronograma (hoja cronograma):
+Se espera que este cronograma sea actualizado y llevado a cabo por cada uno de los responsables. A continuación encontrará el documento con el formato del cronograma:
 
 *[Alexander Trujillo](https://docs.google.com/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit#gid=511296733)*
 
