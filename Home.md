@@ -1,6 +1,6 @@
 #Wiki migración fichas CBC
 
-Este repositorio ha sido creado como una guía de referencia rápida para la migración (y creación) de fichas de taxón en el Catálogo de la Biodiversidad de Colombia, cuyo objetivo es crear comunidad alrededor de la biodiversidad, permitiendo el libre acceso a la información biológica de una forma ilustrada, fácil y de rápido acceso.
+Este repositorio ha sido creado como una guía de referencia rápida para la migración (y creación) de fichas de taxón en el Catálogo de la Biodiversidad de Colombia, cuyo objetivo es formar comunidad alrededor de la biodiversidad, permitiendo el libre acceso a la información biológica de una forma ilustrada, fácil y de rápido acceso.
 
 ## Vista general del proceso
 
