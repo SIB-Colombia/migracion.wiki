@@ -1,4 +1,4 @@
-## 1. Cronograma y plan de trabajo
+Cronograma y plan de trabajo
 
 En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
