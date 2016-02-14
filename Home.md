@@ -15,11 +15,11 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
 **EJEMPLO**
 
-En el siguiente archivo se puede ver que el contratista realizó la firma de su contrato el _11 de febrero_, su plan de trabajo detalla que actualizó fichas de reptiles, creó fichas de reptiles y por ultimo actualizó fichas de plantas. Por lo tanto el documento muestra
+En el siguiente archivo se puede ver que el contratista realizó la firma de su contrato el _11 de febrero_, su plan de trabajo detalla que actualizó fichas de reptiles, creó fichas de reptiles y por ultimo actualizó fichas de plantas. Por lo tanto el documento muestra:
 
 
 <img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/ejemplo.png' />
-
+> _Para aumentar el tamaño haga clic derecho y luego en "Ver Imagen"_
 
 _Primera entrega_
 * Finalización del producto 1 el 16 de febrero.
