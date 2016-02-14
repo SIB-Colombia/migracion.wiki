@@ -2,7 +2,7 @@ En esta sección encontrará una hoja de excel con un listado de todos los eleme
 Para la propuesta del perfil, usted deberá complementar el documento con nuevos elementos que considere necesarios para la documentación de el grupo taxonómico principal con el que trabaja. Tenga en cuenta que puede tanto agregar elementos nuevos ó bien, sugerir cambios a los elementos actuales, a la estructura en que se presentan y a los vocabularios controlados con las respectivas fuentes de referencia de los mismos. 
 
 
-Se espera que este perfil sea actualizado por cada uno de los responsables. A continuación encontrará el documento con el formato (hoja perfil):
+Se espera que este perfil sea actualizado por cada uno de los responsables. A continuación encontrará el documento con el formato:
 
 *[Alexander Trujillo](https://docs.google.com/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit#gid=1799938379)*
 
