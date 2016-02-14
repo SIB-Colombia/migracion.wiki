@@ -2,6 +2,8 @@
 
 Este repositorio ha sido creado como una guía de referencia rápida para la migración de fichas de taxón en el Catálogo de la Biodiversidad de Colombia, cuyo objetivo es crear comunidad alrededor de la biodiversidad, permitiendo el libre acceso a la información biológica de una forma ilustrada, fácil y de rápido acceso.
 
+Consulte la sección [[Documentar un issue|Documentar un Issue]] para sus dudas o consultas.
+
 ## Vista general del proceso
 
 ### [[Cronograma y plan de trabajo|Producto 1]]
