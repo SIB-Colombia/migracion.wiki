@@ -11,5 +11,3 @@ Para realizar una consulta siga los siguientes pasos:
 <img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/issue.png' />
 
 3. Haga clic en **"Submit new issue"**
-
-Si lo desea puede mencionar al equipo de migración haciendo uso del tag **_@equipo_m_**.
