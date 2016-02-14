@@ -10,7 +10,7 @@ Se espera que este cronograma sea actualizado y llevado a cabo por cada uno de l
 
 *[Natalia Gómez](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=511296733)*
 
-Recuerde que la única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
+La única manera de acceder a este documento es haciendo login con su cuenta de correo de Gmail.
 
 En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
