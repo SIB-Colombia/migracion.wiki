@@ -7,3 +7,4 @@ Consulte la sección [[Documentar un issue|Documentar un Issue]] para sus dudas 
 ## Vista general del proceso
 
 ### [[Cronograma y plan de trabajo|Producto 1]]
+### [[Perfil del estándar Plinian Core|Producto 2]]
