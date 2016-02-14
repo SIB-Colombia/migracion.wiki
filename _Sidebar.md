@@ -5,5 +5,5 @@
 + [[Perfil PliC|Perfil PliC]]
 + [[Metodología Editor|Metodología Editor]]
 + [[Metodología Referencias|Metodología Referencias]]
-+ [[Dudas y Consultas|Dudas y Consultas]]
++ [[Documentar un issue|Documentar un issue]]
 + [[Enlaces de interés|Enlaces de interés]]
