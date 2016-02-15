@@ -7,6 +7,7 @@ Un _termino_ PliC es aquel que permite compartir información puntual acerca de 
 Para mas información siga [este enlace.](https://github.com/PlinianCore/Documentation/wiki)
 
 
+
 **ARCHIVO**
 
 Se espera que este perfil sea actualizado por cada uno de los responsables. A continuación encontrará el documento con el formato:
