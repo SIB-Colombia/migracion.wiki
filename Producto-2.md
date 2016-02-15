@@ -28,7 +28,7 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
 2. NO ESTRUCTURADO: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
 
-*DEFINICIÓN- Una explicación breve del término.	
+* DEFINICIÓN- Una explicación breve del término.	
 
 * VOCABULARIO- Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
 
