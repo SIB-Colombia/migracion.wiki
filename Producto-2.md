@@ -24,11 +24,11 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
 * ESTRUCTURA- La manera como se dispone la información en el editor.
 
-             * ATOMIZADO: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias    características predeterminadas
+1. ATOMIZADO: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias    características predeterminadas
 
-             * NO ESTRUCTURADO: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
+2. NO ESTRUCTURADO: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
 
-DEFINICIÓN- Una explicación breve del término.	
+*DEFINICIÓN- Una explicación breve del término.	
 
 * VOCABULARIO- Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
 
