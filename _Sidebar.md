@@ -4,7 +4,6 @@
    + [[Producto 2|Producto 2]]
 + [[Datos a migrar|Datos a migrar]]
 + [[Fichas nuevas|Fichas nuevas]]
-+ [[Perfil PliC|Perfil PliC]]
 + [[Metodología Editor|Metodología Editor]]
 + [[Metodología Referencias|Metodología Referencias]]
 + [[Documentar un issue|Documentar un issue]]
