@@ -14,11 +14,11 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 
 *[Alexander Trujillo](https://docs.google.com/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit#gid=1799938379)*
 
-*[Edgar Herrera](https://docs.google.com/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit#gid=1799938379)*
+*[Edgar Herrera](https://docs.google.com/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit#gid=1163247038)*
 
-*[Julián León](https://docs.google.com/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit#gid=2028233657)*
+*[Julián León](https://docs.google.com/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit#gid=139435739)*
 
-*[Natalia Gómez](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=1799938379)*
+*[Natalia Gómez](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=756039723)*
 
 En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
