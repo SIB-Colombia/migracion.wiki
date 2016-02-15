@@ -24,7 +24,7 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 
 * Encontrará un listado de todos los elementos que se encuentran actualmente en el Editor de fichas, con su definición, estructura y el vocabulario controlado (si lo presentan). 
 * Debe incluir una propuesta de vocabularios controlados para cada uno de los elementos que lo requiera.
-* Ajuste su documento de acuerdo al siguiente ejemplo.
+* Ajuste su documento y remita sus dudas a la sección de _issues_.
 
 **ELEMENTOS**
 
