@@ -26,13 +26,12 @@ En el archivo de trabajo encontrará el documento correspondiente, recuerde que:
 * Debe incluir una propuesta de vocabularios controlados para cada uno de los elementos que lo requiera.
 * Ajuste su documento de acuerdo al siguiente ejemplo.
 
-**EJEMPLO**
+**ELEMENTOS**
 
-Para la propuesta del perfil, usted deberá complementar el documento con nuevos elementos que considere necesarios para la documentación del grupo taxonómico principal con el que trabaja. Tenga en cuenta que puede agregar elementos nuevos o sugerir cambios a los elementos actuales.
+Para la propuesta del perfil, usted deberá ajustar (agregar, eliminar, proponer) el documento  con los elementos que considere necesarios para la correcta documentación del grupo taxonómico principal con el que trabaja. Tenga en cuenta que la "bolsa" de elementos disponibles se encuentra en la [documentación del estándar](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms)
 
-**Tipo de cambios:**
-
-* Cambios en los _Términos PliC_
+* Si desea agregar un elemento nuevo verifique primero que este disponible en la [lista de términos del estándar](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms).
+* Si el elemento no se encuentra justifique en el documento la inclusión de este.
 
 
 
