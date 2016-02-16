@@ -1,7 +1,7 @@
 + [[*Noticias*|Noticias]]
 + [[Inicio|Home]]
 + [[Cronograma y plan de trabajo|Producto 1]]
-+ [[ Perfil del estándar Plinian Core|Producto 2]]
++ [[Perfil del estándar Plinian Core|Producto 2]]
 + [[Datos a migrar|Datos a migrar]]
 + [[Fichas nuevas|Fichas nuevas]]
 + [[Metodología Editor|Metodología Editor]]
