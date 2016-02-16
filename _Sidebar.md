@@ -2,7 +2,7 @@
 + [[Inicio|Home]]
    + [[Cronograma|Producto 1]]
    + [[Perfil|Producto 2]]
-   + [[Fichas nuevas|Fichas nuevas]]
+   + [[Fichas nuevas|Producto 3]]
    + [[Datos a migrar|Datos a migrar]]
    + [[Metodología Editor|Metodología Editor]]
    + [[Metodología Referencias|Metodología Referencias]]
