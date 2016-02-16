@@ -1,4 +1,3 @@
-+ [[Noticias|Noticias]]
 + [[Inicio|Home]]
    + [[Cronograma|Producto 1]]
    + [[Perfil|Producto 2]]
@@ -7,3 +6,4 @@
       + [[Metodología Editor|Metodología Editor]]
       + [[Metodología Referencias|Metodología Referencias]]
 + [[Enlaces de interés|Enlaces de interés]]
++ [[Noticias|Noticias]]
