@@ -7,6 +7,7 @@ Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Doc
 ## Vista general del proceso
 
 ### [[Cronograma y plan de trabajo|Producto 1]]
+[[¿Cómo realizar esta entrega?|¿Cómo realizar esta entrega?]]
 ### [[Perfil del estándar Plinian Core|Producto 2]]
 ### [[Creación de fichas|Producto 3]]
 ### [[Actualización de fichas|Productos 3 y 4]]
