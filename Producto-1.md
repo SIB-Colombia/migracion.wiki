@@ -28,3 +28,5 @@ _Primera entrega_
 _Segunda entrega_
 * Finalización del producto 5 el 15 de marzo, realizando 10 fichas diarias durante 28 días, 5 diarias durante 4 días y 8 el último día.
 * Finalización del producto 6 el 15 de marzo.
+
+Recuerde que cualquier duda o pregunta es valida, consulte la sección Documentar un issue para realizarlas.
