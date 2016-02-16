@@ -18,3 +18,4 @@ Este repositorio ha sido creado como una guía de referencia rápida para la mig
 [¿Cómo realizar esta entrega?](https://github.com/SIB-Colombia/migracion/wiki/Producto-3#c%C3%B3mo-realizar-esta-entrega)
 
 ### [[Actualización de fichas|Productos 4 y 5]]
+[¿Cómo realizar esta entrega?](https://github.com/SIB-Colombia/migracion/wiki/Productos-4-y-5#c%C3%B3mo-realizar-esta-entrega)
