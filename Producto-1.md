@@ -30,8 +30,9 @@ _Segunda entrega_
 * Finalización del producto 6 el 15 de marzo.
 
 
-Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
-
 ###¿Cómo realizar esta entrega?
 
 Esta entrega se dará por cumplida cuando usted realice la actualización de su archivo y lo notifique a través de un _issue_ con el titulo: **_Entrega producto 1_**.
+
+
+Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
