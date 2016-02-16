@@ -28,7 +28,7 @@ Interprete las columnas de acuerdo a su definición:
 
 * **Fuente** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
 
-* **Url** Si la fuente está disponible en internet, ingrese la url de la fuente
+* **URL** Si la fuente está disponible en internet, ingrese la URL de la fuente
 
 
 **ELEMENTOS**
