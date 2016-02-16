@@ -12,3 +12,10 @@ Esta entrega se dará por cumplida cuando usted documente las fichas de su archi
 
 
 > Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
+
+###¿Cómo realizar esta entrega?
+
+Esta entrega se dará por cumplida cuando usted realice la actualización de su archivo (resaltando la fila correspondiente a la ficha creada) y una vez terminadas todas lo notifique a través de un _issue_ con el titulo: **_Entrega producto 3_**. Recuerde que si resalta las fichas creadas en el archivo de referencia podremos realizar la revisión en etapas y por lo tanto se dará el producto por entregado de manera más rápida.
+
+
+> Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
