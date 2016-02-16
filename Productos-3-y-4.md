@@ -4,7 +4,7 @@ La información a migrar y actualizar corresponde a la de las fichas que se encu
 
 *[Alexander Trujillo](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1pdPy04TqT33bG1LXuI5hzbeIYmOh5JJwQl7dAlLSA8I/edit?usp=sharing)* / *[Edgar Herrera](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1EgdzEUAc9LCdsFxoplzjq-Xq6TGPuyUDPUoFm04w0gc/edit?usp=sharing)* / *[Julián León](https://docs.google.com/a/humboldt.org.co/spreadsheets/d/1zIoVjDv9gemf1sQm0WytX8vicJXCxqTf1YAEDilHnWY/edit?usp=sharing)* / *[Natalia Gómez](https://docs.google.com/spreadsheets/d/1qlnbNEdUNEugLECN9eCfcLRMd1CDwmH1SVdVKotsY5Q/edit#gid=1895210680)* / 
 
-### Descripción del archivo
+**DESCRIPCIÓN DEL ARCHIVO**
 
 **nombre:**
 Es el nombre del taxón o el nombre de la ficha.
