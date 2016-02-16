@@ -1,5 +1,4 @@
 + [[*Noticias*|Noticias]]
-
 + [[Inicio|Home]]
 
 + [[Cronograma y plan de trabajo|Producto 1]]
@@ -8,5 +7,6 @@
 + [[Datos a migrar|Datos a migrar]]
 + [[Metodología Editor|Metodología Editor]]
 + [[Metodología Referencias|Metodología Referencias]]
+
 
 + [[Enlaces de interés|Enlaces de interés]]
