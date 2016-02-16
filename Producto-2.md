@@ -42,3 +42,6 @@ Para la propuesta del perfil, usted deberá ajustar (agregar, eliminar, proponer
 ###¿Cómo realizar esta entrega?
 
 Esta entrega se dará por cumplida cuando usted realice la actualización de su archivo y lo notifique a través de un _issue_ con el titulo: **_Entrega producto 2_**. Recuerde que se espera que actualice este producto a medida que su conocimiento del proceso se vaya haciendo más claro.
+
+
+> Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
