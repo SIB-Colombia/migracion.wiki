@@ -8,4 +8,4 @@ A continuación encontrará la información y el enlace al documento con las Fic
 
 ###¿Cómo realizar esta entrega?
 
-Esta entrega se dará por cumplida cuando usted documente las fichas de su archivo y lo notifique a través de un _issue_ con el titulo: **_Entrega producto 3_**. Recuerde que se espera que actualice este producto a medida que su conocimiento del proceso se vaya haciendo más claro.
+Esta entrega se dará por cumplida cuando usted documente las fichas de su archivo y lo notifique a través de un _issue_ con el titulo: **_Entrega producto 3_**.
