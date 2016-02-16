@@ -14,9 +14,9 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 
 Interprete las columnas de acuerdo a su definición:
 
-* **TÉRMINOS PliC-** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas
+* **Términos PliC** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas
 
-* **ESTRUCTURA-** La manera como se dispone la información en el editor.
+* **Estructura** La manera como se dispone la información en el editor.
 
    1. _Atomizado_: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias características predeterminadas
 
