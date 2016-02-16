@@ -6,29 +6,29 @@ La información a migrar y actualizar corresponde a la de las fichas que se encu
 
 **DESCRIPCIÓN DEL ARCHIVO**
 
-**nombre:**
+* **nombre:**
 Es el nombre del taxón o el nombre de la ficha.
 
-**id:**
+* **id:**
 Es el identificador único de cada ficha.
 
-**estado:**
+* **estado:**
 Indica si la ficha a migrar fue realizada reciente o historicamente.
 
-**url_admin:**
+* **url_admin:**
 Es el enlace que lleva a la plataforma administrativa del catálogo
 
-**url_cbc:**
+* **url_cbc:**
 Es el enlace que lleva a la página del catálogo.
 
-**reino:**
+* **reino:**
 Reino del taxón.
 
-**clase:**
+* **clase:**
 Clase del taxón
 
-**familia:**
+* **familia:**
 Familia del taxón
 
-**proveedor_de_contenido:**
+* **proveedor_de_contenido:**
 Indica el proveedor de contenido a ser documentado en el Editor de Fichas.
