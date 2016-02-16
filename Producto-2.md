@@ -14,21 +14,21 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 
 Interprete las columnas de acuerdo a su definición:
 
-* **Términos PliC** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas
+* **Términos PliC:** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas
 
-* **Estructura** La manera como se dispone la información en el editor.
+* **Estructura:** La manera como se dispone la información en el editor.
 
    1. _Atomizado_: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias características predeterminadas
 
    2. _No estructurado_: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
 
-* **Definición** Una explicación breve del término.	
+* **Definición:** Una explicación breve del término.	
 
-* **Vocabulario** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
+* **Vocabulario:** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
 
-* **Fuente** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
+* **Fuente:** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
 
-* **URL** Si la fuente está disponible en internet, ingrese la URL de la fuente
+* **URL:** Si la fuente está disponible en internet, ingrese la URL de la fuente
 
 
 **ELEMENTOS**
