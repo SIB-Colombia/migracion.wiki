@@ -18,9 +18,9 @@ Interprete las columnas de acuerdo a su definición:
 
 * **ESTRUCTURA-** La manera como se dispone la información en el editor.
 
-1. ATOMIZADO: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias    características predeterminadas
+   1. ATOMIZADO: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias    características predeterminadas
 
-2. NO ESTRUCTURADO: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
+   2. NO ESTRUCTURADO: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
 
 * **DEFINICIÓN-** Una explicación breve del término.	
 
