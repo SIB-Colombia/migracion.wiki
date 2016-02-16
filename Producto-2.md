@@ -22,13 +22,13 @@ Interprete las columnas de acuerdo a su definición:
 
    2. _No estructurado_: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
 
-* **DEFINICIÓN-** Una explicación breve del término.	
+* **<definición-** Una explicación breve del término.	
 
-* **VOCABULARIO-** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
+* **Vocabulario** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
 
-* **FUENTE-** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
+* **Fuente** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
 
-* **URL-** Si la fuente está disponible en internet, ingrese la url de la fuente
+* **Url** Si la fuente está disponible en internet, ingrese la url de la fuente
 
 
 **ELEMENTOS**
