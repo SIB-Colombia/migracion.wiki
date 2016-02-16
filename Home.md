@@ -8,3 +8,5 @@ Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Doc
 
 ### [[Cronograma y plan de trabajo|Producto 1]]
 ### [[Perfil del estándar Plinian Core|Producto 2]]
+### [[Creación de fichas|Producto 2]]
+### [[Actualización de fichas|Producto 2]]
