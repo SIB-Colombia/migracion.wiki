@@ -9,3 +9,6 @@ A continuación encontrará la información y el enlace al documento con las Fic
 ###¿Cómo realizar esta entrega?
 
 Esta entrega se dará por cumplida cuando usted documente las fichas de su archivo y lo notifique a través de un _issue_ con el titulo: **_Entrega producto 3_**.
+
+
+> Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
