@@ -34,15 +34,15 @@ El elemento **Forma de vida** se encuentra resaltado en azul, como ejemplo para 
 
 * **Estado actual del Vocabulario:** Indica si el elemento cuenta con un vocabulario controlado actualmente o si se debe considerar una revisión de vocabularios potenciales para su uso. 	
 
-1. _SI_: El elemento actualmente posee un vocabulario controlado.
+   1. _SI_: El elemento actualmente posee un vocabulario controlado.
 
-2. _REVISAR_: El elemento requiere una revisión de posibles características que compongan el vocabulario controlado.
+   2. _REVISAR_: El elemento requiere una revisión de posibles características que compongan el vocabulario controlado.
 
 * **Vocabulario sugerido:** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
 
-1. _Característica principal_: El vocabulario básico con las características esenciales para representar el elemento.
+   1. _Característica principal_: El vocabulario básico con las características esenciales para representar el elemento.
 
-2. _Característica derivada_: El vocabulario secundario, el cual depende de la selección de la característica principal. Es decir, la característica derivada se utiliza para profundizar sobre aspectos de la característica principal. 
+   2. _Característica derivada_: El vocabulario secundario, el cual depende de la selección de la característica principal. Es decir, la característica derivada se utiliza para profundizar sobre aspectos de la característica principal. 
 
 * **Fuente del vocabulario:** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear.	
 
