@@ -14,21 +14,39 @@ Se espera que este perfil sea actualizado por cada uno de los responsables. A co
 
 Interprete las columnas de acuerdo a su definición:
 
-* **Términos PliC:** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas
+El elemento **Forma de vida** se encuentra resaltado en azul, como ejemplo para la documentación de la tabla del Perfil.
 
-* **Estructura:** La manera como se dispone la información en el editor.
+* **Términos PliC:** Encontrará un listado de todos los términos que se encuentran actualmente en el Editor de fichas.
 
-   1. _Atomizado_: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias características predeterminadas
+* **Término Sugerido:** Ingrese en esta columna el nombre del Término que desea agregar(cree una fila nueva) o modificar (frente al Término PliC preexistente).
 
-   2. _No estructurado_: Caja de texto que le permite al usuario ingresar la información que considere pertinente	
+* **Estructura Actual:** La manera como se dispone la información en el editor.
 
-* **Definición:** Una explicación breve del término.	
+   1. _Atomizado_: Lista desplegable o de chequeo que le brindan al usuario la oportunidad de elegir entre varias características predeterminadas.
 
-* **Vocabulario:** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
+   2. _No estructurado_: Caja de texto que le permite al usuario ingresar la información que considere pertinente.	
 
-* **Fuente:** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear	
+* **Estructura Sugerida:** La manera como cree usted que se debe la información sobre este elemento.
 
-* **URL:** Si la fuente está disponible en internet, ingrese la URL de la fuente
+* **Definición Actual:** Una explicación breve del término en inglés.
+
+* **Definición Sugerida:** Una explicación breve del término en español.	
+
+* **Estado actual del Vocabulario:** Indica si el elemento cuenta con un vocabulario controlado actualmente o si se debe considerar una revisión de vocabularios potenciales para su uso. 	
+
+1. _SI_: El elemento actualmente posee un vocabulario controlado.
+
+2. _REVISAR_: El elemento requiere una revisión de posibles características que compongan el vocabulario controlado.
+
+* **Vocabulario sugerido:** Si el elemento tiene estructura atomizada, se deben emplear vocabularios controlados para crear la lista de características que mejor representen el atributo.	
+
+1. _Característica principal_: El vocabulario básico con las características esenciales para representar el elemento.
+
+2. _Característica derivada_: El vocabulario secundario, el cual depende de la selección de la característica principal. Es decir, la característica derivada se utiliza para profundizar sobre aspectos de la característica principal. 
+
+* **Fuente del vocabulario:** La referencia del origen del nuevo término y los vocabularios controlados que propone emplear.	
+
+* **URL:** Si la fuente está disponible en internet, ingrese la URL de la fuente.
 
 
 **ELEMENTOS**
@@ -36,8 +54,10 @@ Interprete las columnas de acuerdo a su definición:
 Para la propuesta del perfil, usted deberá ajustar (agregar, eliminar, proponer) el documento  con los elementos que considere necesarios para la correcta documentación del grupo taxonómico principal con el que trabaja. Tenga en cuenta que la "bolsa" de elementos disponibles se encuentra en la [documentación del estándar](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms)
 
 * Si desea agregar un elemento nuevo verifique primero que este disponible en la [lista de términos del estándar](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms).
-* Si el elemento no se encuentra justifique en el documento la inclusión de este
+* Si el elemento no se encuentra justifique en el documento la inclusión de este.
+Para esto agregue una **nueva** fila en bajo la sección en la que considera que se debe incluir el nuevo elemento. 
 * Ajuste su documento y remita sus dudas a la sección de _issues_.
+
 
 ###¿Cómo realizar esta entrega?
 
