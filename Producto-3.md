@@ -15,7 +15,7 @@ Buenas tardes @enataliagomezm @alexander086 @jojuleon,
 
 Recuerden que para la entrega del [Producto 3](https://github.com/SIB-Colombia/migracion/wiki/Producto-3#c%C3%B3mo-realizar-esta-entrega) agradezco que, al igual que hizo @edgarestebanhc (issue #24), reporten la finalización a través de un issue. Para poder realizar la revisión de este producto específico agradezco entonces agreguen una columna adicional a la pestaña **Fichas nuevas** de su archivo con el nombre "Link Editor" en la cual pongan el enlace a cada ficha nueva, para poder revisar cada una en detalle.
 
-![image](https://cloud.githubusercontent.com/assets/7794970/13269420/9a3857f0-da55-11e5-8a35-fc7e1dcd0842.png)
+<img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/a_edgar.png' />
 
 Una vez entreguen este producto, se les informará sobre los ajustes que posiblemente deban realizar. Para ello deberán revisar en el mismo archivo y pestaña la columna "Observaciones" y realizar las correcciones respectivas para cada ficha, para dar el producto como entregado y validado.
 
