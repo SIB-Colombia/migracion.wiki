@@ -20,5 +20,8 @@ Recuerden que para la entrega del [Producto 3](https://github.com/SIB-Colombia/m
 Una vez entreguen este producto, se les informará sobre los ajustes que posiblemente deban realizar. Para ello deberán revisar en el mismo archivo y pestaña la columna "Observaciones" y realizar las correcciones respectivas para cada ficha, para dar el producto como entregado y validado.
 
 ![image](https://cloud.githubusercontent.com/assets/7794970/13269762/8aff1420-da57-11e5-8eb1-1675a08a4075.png)
+Para dar cumplimiento a este [Producto 3](https://github.com/SIB-Colombia/migracion/wiki/Producto-3#c%C3%B3mo-realizar-esta-entrega) se dispuso la carpeta "NUEVAS" en Mendeley con sub-carpetas por cada uno de los grupos taxonómicos asignados (Anfibios, Insectos, Mamíferos, Reptiles). Por favor asocien las referencias empleadas en cada ficha a la carpeta correspondiente, agregando el TAG de cada especie o taxón.
+![image](https://cloud.githubusercontent.com/assets/7794970/13270972/a3f3eec6-da5f-11e5-8a80-21b7578770f8.png)
 
+No olviden que, al igual que con las demás fichas, asociado a este producto deben entregar los BibTeX generados para documentar las referencias de cada ficha.
 > Recuerde que **cualquier duda o pregunta es valida**, consulte la sección [[Documentar un issue|Documentar un Issue]] para realizarlas.
