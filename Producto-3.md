@@ -11,8 +11,6 @@ A continuación encontrará el archivo de referencia con la información y el en
 
 Esta entrega se dará por cumplida cuando usted realice la actualización de su archivo (resaltando la fila correspondiente a la ficha creada) y una vez terminadas todas lo notifique a través de un _issue_ con el titulo: **_Entrega producto 3_**. Recuerde que si resalta las fichas creadas en el archivo de referencia podremos realizar la revisión en etapas y por lo tanto se dará el producto por entregado de manera más rápida.
 
-Buenas tardes @enataliagomezm @alexander086 @jojuleon,
-
 Recuerden que para la entrega del [Producto 3](https://github.com/SIB-Colombia/migracion/wiki/Producto-3#c%C3%B3mo-realizar-esta-entrega) agradezco que, al igual que hizo @edgarestebanhc (issue #24), reporten la finalización a través de un issue. Para poder realizar la revisión de este producto específico agradezco entonces agreguen una columna adicional a la pestaña **Fichas nuevas** de su archivo con el nombre "Link Editor" en la cual pongan el enlace a cada ficha nueva, para poder revisar cada una en detalle.
 
 <img src='https://github.com/SIB-Colombia/migracion/wiki/wiki-docs/imagenes/a_edgar.png' />
