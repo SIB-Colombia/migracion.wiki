@@ -1,6 +1,10 @@
 ##Entregas
-* Para recibir el primer pago el 30* de **marzo** se debe realizar la primera entrega a más tardar el **10 de ese mes**.
-* Para recibir el segundo pago el 30* de **abril** se debe realizar la segunda entrega a más tardar el **8 de ese mes**.
+* Para recibir el primer pago el 30* de **marzo**:
+  * 100% para el 3 de marzo
+
+* Para recibir el segundo pago el 30* de **abril**:
+  * 60% para el 15 de marzo
+  * 40% para el 29 de marzo
 
 > *sujeto al área administrativa
 
