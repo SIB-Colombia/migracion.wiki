@@ -6,5 +6,5 @@
       + [[Metodología Editor|Metodología Editor]]
       + [[Metodología Referencias|Metodología Referencias]]
 + [[Enlaces de interés|Enlaces de interés]]
-+ [[Fechas importantes|Fechas]]
++ [[Fechas importantes|Fecha]]
 + [[Noticias|Noticias]]
