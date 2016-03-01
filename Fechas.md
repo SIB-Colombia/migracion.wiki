@@ -2,7 +2,7 @@
 * Para recibir el pago el 30* de marzo se debe realizar la primera entrega a más tardar el 10 de ese mes.
 * Para recibir el pago el 30* de abril se debe realizar la segunda entrega a más tardar el 8 de ese mes.
 
-> *sujeto a el área administrativa
+> *sujeto al área administrativa
 
 ##Documentos
 1. Memorando para jurídica: Este formato debe ser firmado por el supervisor del contrato.
